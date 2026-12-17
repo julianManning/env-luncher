@@ -17,6 +17,7 @@ It is a single batch file with nothing to install.
  P. Python (base)
  J. Julia 1.11.2
  R. R 4.5.3
+ F. Change projects folder
  Q. Quit
 ------------------------------------------------------
  2 = terminal    2j = JupyterLab    2v = VS Code
@@ -37,8 +38,10 @@ At the first menu, press Enter to repeat your last launch.
 You need Windows and Miniconda, Anaconda or Miniforge.
 
 1. Download the repository with **Code > Download ZIP** and extract it.
-2. Open `env-launcher.bat` in a text editor and set `PROJECTS_DIR` to the folder that holds your projects.
-3. Double-click `env-launcher.bat`.
+2. Double-click `env-launcher.bat`.
+3. The first time, it asks for the folder that holds all your projects. Paste the path or drag the folder into the window.
+
+Your projects folder is remembered. To change it, choose `F` in the menu.
 
 ### Settings
 
@@ -47,7 +50,6 @@ They are at the top of `env-launcher.bat`.
 | Setting | What it does |
 |---|---|
 | `CLOSE_AFTER_LAUNCH` | `true` closes the menu after a launch, `false` keeps it open |
-| `PROJECTS_DIR` | Folder that holds your projects. Leave it empty to skip the project step |
 | `CONDA_DIR` | Conda folder. Leave it empty to find it automatically |
 
 ### Add the icon
@@ -62,7 +64,7 @@ They are at the top of `env-launcher.bat`.
 - JupyterLab must be installed in the environment you choose.
 - VS Code must be on PATH. It may still ask you to select the Python interpreter the first time you open a project.
 - Julia and R appear only if they are found: Julia on PATH, R in `Program Files\R`.
-- Your last launch is saved in `%LOCALAPPDATA%\env-launcher\last.txt`.
+- Your projects folder and last launch are saved in `%LOCALAPPDATA%\env-launcher`. Delete that folder to start fresh.
 
 ## License
 
