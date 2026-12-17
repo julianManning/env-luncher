@@ -80,6 +80,7 @@ Your choice:
 env-launcher/
 │
 ├── env-launcher.bat         # The launcher, with its settings at the top
+├── create-shortcut.bat      # Puts a shortcut with the icon on your desktop
 ├── README.md
 ├── LICENSE
 │
@@ -102,9 +103,8 @@ Double-click `env-launcher.bat`. It asks for the folder that holds all your proj
 * Type a number to choose an environment. Add `j` for JupyterLab or `v` for VS Code.
 * Choose a project, or press Enter to open the main projects folder.
 
-### Step 4: Add the Icon (Optional)
-* Right-click `env-launcher.bat` and create a shortcut.
-* In the shortcut's **Properties**, choose **Change Icon** and select `ico\env_launcher.ico`.
+### Step 4: Desktop Shortcut (Optional)
+Double-click `create-shortcut.bat`. It puts an **Env Launcher** shortcut on your desktop with the icon already set. Run it again if you move the folder.
 
 ---
 
